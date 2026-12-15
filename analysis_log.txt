@@ -1,0 +1,52 @@
+=== INPUT ===
+Soleus (OSD-770): 21901 genes | expressed (mean>=10): 14972 | padj<0.05: 4915 | strict (|log2FC|>1.5): 913 | padj missing: 2154
+Tibialis anterior (OSD-576): 18871 genes | expressed (mean>=10): 15154 | padj<0.05: 1696 | strict (|log2FC|>1.5): 170 | padj missing: 2810
+
+=== PANEL SUMMARY (relaxed = padj<0.05) ===
+           muscle                  category  genes_in_panel_expressed  sig_padj<0.05  sig_up  sig_down  sig_strict(|log2FC|>1.5)  share_sig_in_panel  share_sig_all_other_genes  fisher_odds_ratio  fisher_p  fisher_p_bonferroni_x6
+           Soleus          Calcium handling                        28             13      10         3                         1               0.464                      0.301               2.01    0.0660                  0.3961
+           Soleus Mechanosensitive channels                        15              4       3         1                         1               0.267                      0.302               0.84    1.0000                  1.0000
+           Soleus     Excitability channels                        70             25      20         5                         5               0.357                      0.302               1.29    0.3000                  1.0000
+Tibialis anterior          Calcium handling                        28              0       0         0                         0               0.000                      0.113               0.00    0.0672                  0.4030
+Tibialis anterior Mechanosensitive channels                        14              1       0         1                         0               0.071                      0.113               0.61    1.0000                  1.0000
+Tibialis anterior     Excitability channels                        66              4       3         1                         0               0.061                      0.113               0.51    0.2399                  1.0000
+
+=== PATTERN COUNTS (expressed genes in panels) ===
+pattern                    TA only  neither  soleus only
+category                                                
+Calcium handling                 0       15           13
+Excitability channels            4       48           25
+Mechanosensitive channels        1       11            4
+
+Spearman correlation of log2FC, soleus vs TA, all panel genes expressed in both (n=102): rho=0.17, p=0.0816
+  Calcium handling: n=28, rho=0.15, p=0.436
+  Mechanosensitive channels: n=15, rho=0.14, p=0.612
+  Excitability channels: n=59, rho=0.19, p=0.159
+Genes significant in at least one muscle: 42; same direction in both muscles: 23
+Genes whose flight effect differs between muscles (exploratory, BH-adj p<0.05): 17
+                         category  l2fc_sol  l2fc_ta  diff_padj
+Stim2            Calcium handling    0.6301  -0.0057     0.0301
+Atp2b4           Calcium handling    0.3655  -0.4596     0.0165
+Atp2a2           Calcium handling   -0.6419   0.0034     0.0439
+Sln              Calcium handling   -1.4314   0.2190     0.0286
+Pln              Calcium handling   -3.4858  -0.2612     0.0000
+Kcnh7       Excitability channels    1.6614  -0.8668     0.0439
+Hcn1        Excitability channels    1.4362  -0.0989     0.0286
+Scn2a       Excitability channels    1.3621  -0.2527     0.0000
+Kcnc3       Excitability channels    1.3473  -0.4736     0.0125
+Kcnc4       Excitability channels    1.3003  -0.0548     0.0439
+Kcnq5       Excitability channels    1.0581  -0.0047     0.0286
+Kcnab1      Excitability channels    0.5813  -0.2134     0.0368
+Kcnmb1      Excitability channels    0.1171  -1.1113     0.0439
+Kcnj2       Excitability channels   -0.0450   1.0359     0.0368
+Trpv4   Mechanosensitive channels    0.5290  -0.3000     0.0385
+Trpc6   Mechanosensitive channels    0.4457  -1.0310     0.0299
+Pkd2    Mechanosensitive channels   -0.2689   0.0894     0.0368
+
+=== HOUSING CHECK (ground control vs vivarium control also significant) ===
+soleus: 5 of 45 significant panel genes also differ GC vs VIV: Cacnb1, Piezo2, Pkd2, Pln, Scn2a
+TA: 0 of 5 significant panel genes also differ GC vs VIV: -
+
+=== SANITY CHECK (TA preprint reports Nmrk2 down, Pnmt up) ===
+TA Nmrk2: log2FC=-3.93, padj=3.4e-09
+TA Pnmt: log2FC=4.01, padj=7.2e-30

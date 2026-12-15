@@ -1,0 +1,7 @@
+muscle,category,genes_in_panel_expressed,sig_padj<0.05,sig_up,sig_down,sig_strict(|log2FC|>1.5),share_sig_in_panel,share_sig_all_other_genes,fisher_odds_ratio,fisher_p,fisher_p_bonferroni_x6
+Soleus,Calcium handling,28,13,10,3,1,0.464,0.301,2.01,0.06601175275343779,0.39607051652062675
+Soleus,Mechanosensitive channels,15,4,3,1,1,0.267,0.302,0.84,1.0,1.0
+Soleus,Excitability channels,70,25,20,5,5,0.357,0.302,1.29,0.3000316355256789,1.0
+Tibialis anterior,Calcium handling,28,0,0,0,0,0.0,0.113,0.0,0.06717201714557039,0.40303210287342234
+Tibialis anterior,Mechanosensitive channels,14,1,0,1,0,0.071,0.113,0.61,1.0,1.0
+Tibialis anterior,Excitability channels,66,4,3,1,0,0.061,0.113,0.51,0.23990792173131892,1.0
